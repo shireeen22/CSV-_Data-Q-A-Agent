@@ -1,0 +1,6 @@
+pandas>=2.0
+groq>=0.11.0
+python-dotenv>=1.0
+streamlit>=1.35
+plotly>=5.20
+openpyxl>=3.1
